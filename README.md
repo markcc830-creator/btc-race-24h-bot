@@ -1,7 +1,12 @@
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/markcc830-creator/btc-race-24h-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/markcc830-creator/btc-race-24h-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
 # BTC 24h race bot
 
 Hourly 3-hour momentum regime bot for make.fun's "Race a BTC trading bot live
-for 24 hours" (btc-race-24h-20261201-1800). Trades cbBTC on 1-minute bars
+for 24 hours" (btc-race-24h-20261201-1800). See the bounty page:
+https://make.fun/bounty/btc-race-24h-20261201-1800 — trades cbBTC on 1-minute bars
 with $1,000 of paper money, long only.
 
 Strategy: group bars into 60-minute closes; buy full equity when the 3-hour
